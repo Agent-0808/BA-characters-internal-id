@@ -7210,5 +7210,17 @@
     "name": "CH0339_home",
     "remark": "",
     "type": "home"
+  },
+  {
+    "id": 1930,
+    "name": "CH0327_home",
+    "remark": "",
+    "type": "home"
+  },
+  {
+    "id": 1931,
+    "name": "CH0327_Emoji",
+    "remark": "技能互动动画",
+    "type": "spr"
   }
 ]
