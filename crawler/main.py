@@ -27,6 +27,7 @@ from .api import APIClient
 from .output import OutputWriter, StudentAggregator, CsvGenerator
 from .crawler import Crawler
 from .models import School, SkippedRecord
+from .name_overrides import apply_overrides
 
 
 # 日志配置
@@ -70,8 +71,11 @@ async def generate_intermediate_files(cache_manager: CacheManager) -> list[Skipp
     # 4. 聚合数据
     aggregator = StudentAggregator(schools_map)
     students, spines, student_skipped = aggregator.aggregate(student_cache_data, spine_cache_data)
-    
-    # 5. 写入文件
+
+    # 5. 应用姓名人工修正表（写入中间 JSON 前，CSV 由中间 JSON 派生，同步生效）
+    apply_overrides(students)
+
+    # 6. 写入文件
     writer = OutputWriter()
     writer.write_schools_json(schools_list)
     writer.write_students_json(students)

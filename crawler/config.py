@@ -41,6 +41,11 @@ SCHOOL_NAMES_FILENAME: str = "school_names.json"
 # 由 crawler/skin_map.py 的 translate_skin() 查询，未覆盖词条输出空串
 SKIN_MAP_FILENAME: str = "skin_map.json"
 
+# 学生姓名人工修正表
+# 由 crawler/name_overrides.py 的 apply_overrides() 在角色聚合后应用，
+# 用于修正上游数据源中不会更改的命名问题
+NAME_OVERRIDES_FILENAME: str = "name_overrides.json"
+
 # 缓存目录配置
 _CACHE_DIR = Path("cache")
 if Path.cwd().name == "crawler":

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 135,
+    "field": "given_name",
+    "from": "白子*恐怖",
+    "to": "白子＊恐怖"
+  },
+  {
+    "id": 135,
+    "field": "given_name_en",
+    "from": "Shiroko*terror",
+    "to": "Shiroko*Terror"
+  },
+  {
+    "id": 135,
+    "field": "given_name_tw",
+    "from": "白子*TERROR",
+    "to": "白子＊TERROR"
+  },
+  {
+    "id": 173,
+    "field": "given_name_en",
+    "from": "Plana (Planetarium)",
+    "to": "Plana"
+  },
+  {
+    "id": 619,
+    "field": "family_name_tw",
+    "from": "",
+    "to": "尼子"
+  }
+]
