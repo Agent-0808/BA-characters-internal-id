@@ -234,8 +234,8 @@
 133,888,类型 (home),CH0158_home,,调月 莉音,調月 リオ,Tsukatsuki Rio,4,千禧科学学院
 133,900,类型 (home),CH0158_home_fix,光线修复,调月 莉音,調月 リオ,Tsukatsuki Rio,4,千禧科学学院
 134,1183,类型 (home),CH0166_home,,河驹风 兰舞,河駒風 ラブ,Komakaze Rabu,2,圣三一综合学园
-135,777,类型 (home),CH0263_home,,砂狼 白子*恐怖,砂狼 シロコ＊テラー,Sunaookami Shiroko*terror,1,阿比多斯高中
-135,798,类型 (home),CH0263_home_fix,光线修复,砂狼 白子*恐怖,砂狼 シロコ＊テラー,Sunaookami Shiroko*terror,1,阿比多斯高中
+135,777,类型 (home),CH0263_home,,砂狼 白子＊恐怖,砂狼 シロコ＊テラー,Sunaookami Shiroko*Terror,1,阿比多斯高中
+135,798,类型 (home),CH0263_home_fix,光线修复,砂狼 白子＊恐怖,砂狼 シロコ＊テラー,Sunaookami Shiroko*Terror,1,阿比多斯高中
 136,654,类型 (home),Ibuki_home,伊吹,丹花 伊吹,丹花 イブキ,Tanga Ibuki,3,格赫娜学园
 136,853,类型 (home),Ibuki_home_fix,光线修复,丹花 伊吹,丹花 イブキ,Tanga Ibuki,3,格赫娜学园
 137,404,类型 (home),CH0100_home,,角楯 花凛,角楯 カリン,Kakudate Karin,4,千禧科学学院
@@ -294,7 +294,7 @@
 171,946,类型 (home),NP0032_npc_CN,国服,扇喜 葵,扇喜 アオイ,Oki Aoi,12,联邦学生会
 171,951,后缀 (cn),NP0032_spr_CN,国服,扇喜 葵,扇喜 アオイ,Oki Aoi,12,联邦学生会
 171,1434,类型 (home),NP0032_npc_HD,,扇喜 葵,扇喜 アオイ,Oki Aoi,12,联邦学生会
-173,1569,类型 (home),Arona_workpage_nighttime_02,,普拉娜,プラナ,Plana (Planetarium),6,夏莱
+173,1569,类型 (home),Arona_workpage_nighttime_02,,普拉娜,プラナ,Plana,6,夏莱
 175,486,类型 (home),Karin_home,,角楯 花凛,角楯 カリン,Kakudate Karin,4,千禧科学学院
 175,1037,后缀 (steam),karin_spr_Steam,Steam版初始立绘,角楯 花凛,角楯 カリン,Kakudate Karin,4,千禧科学学院
 176,488,类型 (home),Kayoko_home,,鬼方 佳代子,鬼方 カヨコ,Onikata Kayoko,3,格赫娜学园
