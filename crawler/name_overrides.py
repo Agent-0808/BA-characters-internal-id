@@ -12,6 +12,7 @@
 
 import json
 import logging
+import os
 from functools import cache
 from pathlib import Path
 from typing import Any
@@ -31,6 +32,13 @@ def get_overrides() -> list[dict[str, Any]]:
         return json.load(f)
 
 
+def _warn(message: str) -> None:
+    """记录告警；在 GitHub Actions 中额外输出 annotation，便于在运行摘要中查看"""
+    logging.warning(message)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print(f"::warning::{message}", flush=True)
+
+
 def apply_overrides(students: list[Student]) -> int:
     """应用姓名修正表，返回实际替换的条目数"""
     overrides = get_overrides()
@@ -47,22 +55,22 @@ def apply_overrides(students: list[Student]) -> int:
         target = entry.get("to", "")
 
         if not isinstance(student_id, int) or not field:
-            logging.warning(f"姓名修正表条目格式无效，已跳过: {entry}")
+            _warn(f"姓名修正表条目格式无效，已跳过: {entry}")
             continue
 
         student = index.get(student_id)
         if student is None:
-            logging.warning(f"姓名修正表指向的学生不存在（id={student_id}，field={field}）")
+            _warn(f"姓名修正表指向的学生不存在（id={student_id}，field={field}）")
             continue
 
         current = getattr(student, field)
         if current == target:
-            logging.info(f"学生 id={student_id} 的 {field} 已是修正值，建议删除该条修正")
+            _warn(f"学生 id={student_id} 的 {field} 已是修正值，建议删除该条修正")
         elif current == source:
             setattr(student, field, target)
             applied += 1
         else:
-            logging.warning(
+            _warn(
                 f"学生 id={student_id} 的 {field} 与预期原值不符，未修正"
                 f"（预期 {source!r}，实得 {current!r}）"
             )

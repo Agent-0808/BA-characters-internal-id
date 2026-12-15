@@ -287,6 +287,7 @@ jobs:
             "repoUrl": "https://github.com/${{ github.repository }}",
             "updateDate": "${{ steps.meta.outputs.date }}",
             "codeVersion": "${{ env.CODE_VERSION }}",
+            "releaseTag": "${{ steps.release_tag.outputs.tag }}",
             "releaseUrl": "https://github.com/${{ github.repository }}/releases/tag/${{ steps.release_tag.outputs.tag }}",
             "webCommitHash": "${{ github.sha }}",
             "dataCommitHash": "${DATA_COMMIT_HASH}"
@@ -316,7 +317,6 @@ jobs:
             output/skipped_ids.csv
             output/students.json
             output/spines.json
-            release_assets/skin_map.json
             release_assets/BA-Characters-Internal-ID.zip
             release_assets/cache.zip
         env:
