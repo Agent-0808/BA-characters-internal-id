@@ -7137,7 +7137,7 @@
           1380
         ],
         "is_install": true,
-        "is_install_cn": false,
+        "is_install_cn": true,
         "is_install_global": true,
         "rarity": 1,
         "limited": true,
@@ -7704,7 +7704,7 @@
           1185
         ],
         "is_install": true,
-        "is_install_cn": false,
+        "is_install_cn": true,
         "is_install_global": true,
         "rarity": 3,
         "limited": true,
@@ -9046,7 +9046,7 @@
           1184
         ],
         "is_install": true,
-        "is_install_cn": false,
+        "is_install_cn": true,
         "is_install_global": true,
         "rarity": 3,
         "limited": true,
