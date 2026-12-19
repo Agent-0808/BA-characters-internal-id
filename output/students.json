@@ -16091,7 +16091,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E8%A1%A3%E6%96%90%20%E8%8E%B1%E5%A8%9C/original/rena.png",
+        "avatar": "//static.kivo.wiki/images/students/%E8%A1%A3%E6%96%90%20%E8%8E%B1%E5%A8%9C/original/Student_Portrait_CH0305_Collection.png",
         "spines": [
           1305,
           1450
@@ -18611,6 +18611,84 @@
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": "CH0338"
+      }
+    ]
+  },
+  {
+    "id": 653,
+    "family_name": "肥田",
+    "given_name": "育美",
+    "family_name_jp": "肥田",
+    "given_name_jp": "イクミ",
+    "family_name_kr": "",
+    "given_name_kr": "",
+    "family_name_en": "Hida",
+    "given_name_en": "Ikumi",
+    "family_name_tw": "",
+    "given_name_tw": "",
+    "family_name_cn": "",
+    "given_name_cn": "",
+    "school_id": 2,
+    "is_npc": false,
+    "pages": [
+      {
+        "page_id": 653,
+        "skin": "",
+        "skin_jp": "",
+        "skin_kr": "",
+        "skin_en": "",
+        "skin_tw": "",
+        "skin_cn": "",
+        "avatar": "//static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
+        "spines": [],
+        "is_install": true,
+        "is_install_cn": false,
+        "is_install_global": false,
+        "rarity": 3,
+        "limited": false,
+        "sd_model_image": "",
+        "recollection_lobby_image": "",
+        "game_id": 0,
+        "dev_name": ""
+      }
+    ]
+  },
+  {
+    "id": 654,
+    "family_name": "真壁",
+    "given_name": "麻美",
+    "family_name_jp": "真壁",
+    "given_name_jp": "マミ",
+    "family_name_kr": "",
+    "given_name_kr": "",
+    "family_name_en": "Makabe",
+    "given_name_en": "Mami",
+    "family_name_tw": "",
+    "given_name_tw": "",
+    "family_name_cn": "",
+    "given_name_cn": "",
+    "school_id": 2,
+    "is_npc": false,
+    "pages": [
+      {
+        "page_id": 654,
+        "skin": "",
+        "skin_jp": "",
+        "skin_kr": "",
+        "skin_en": "",
+        "skin_tw": "",
+        "skin_cn": "",
+        "avatar": "//static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
+        "spines": [],
+        "is_install": true,
+        "is_install_cn": false,
+        "is_install_global": false,
+        "rarity": 3,
+        "limited": false,
+        "sd_model_image": "",
+        "recollection_lobby_image": "",
+        "game_id": 0,
+        "dev_name": ""
       }
     ]
   }
