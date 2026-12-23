@@ -6320,7 +6320,7 @@
         ],
         "is_install": true,
         "is_install_cn": false,
-        "is_install_global": false,
+        "is_install_global": true,
         "rarity": 3,
         "limited": false,
         "sd_model_image": "//static.kivo.wiki/images/students/%E9%AC%BC%E6%80%92%E5%B7%9D%20%E9%9C%9E/%E6%B3%B3%E8%A3%85/EnemyInfo_CH0328.png",
@@ -8183,6 +8183,28 @@
         "recollection_lobby_image": "//static.kivo.wiki/images/students/%E4%B8%8B%E6%B1%9F%20%E5%B0%8F%E6%98%A5/%E6%B3%B3%E8%A3%85/CH0205_home_Idle_01_0.8584000000000002.jpg",
         "game_id": 16013,
         "dev_name": "CH0205"
+      },
+      {
+        "page_id": 655,
+        "skin": "园艺",
+        "skin_jp": "",
+        "skin_kr": "",
+        "skin_en": "",
+        "skin_tw": "",
+        "skin_cn": "",
+        "avatar": "//static.kivo.wiki/images/students/%E4%B8%8B%E6%B1%9F%20%E5%B0%8F%E6%98%A5/%E5%9B%AD%E8%89%BA/CH0360_spr_Idle_01_1.9886005077209568.png",
+        "spines": [
+          1935
+        ],
+        "is_install": false,
+        "is_install_cn": false,
+        "is_install_global": false,
+        "rarity": 0,
+        "limited": false,
+        "sd_model_image": "",
+        "recollection_lobby_image": "",
+        "game_id": 0,
+        "dev_name": ""
       }
     ]
   },
@@ -16856,7 +16878,7 @@
   {
     "id": 589,
     "family_name": "密井",
-    "given_name": "京子",
+    "given_name": "杏子",
     "family_name_jp": "密井",
     "given_name_jp": "キョウコ",
     "family_name_kr": "미츠이",
@@ -18620,8 +18642,8 @@
     "given_name": "育美",
     "family_name_jp": "肥田",
     "given_name_jp": "イクミ",
-    "family_name_kr": "",
-    "given_name_kr": "",
+    "family_name_kr": "히다",
+    "given_name_kr": "이쿠미",
     "family_name_en": "Hida",
     "given_name_en": "Ikumi",
     "family_name_tw": "",
@@ -18639,17 +18661,20 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20/original/ikumi.jpg",
-        "spines": [],
+        "avatar": "//static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/Student_Portrait_CH0358_Collection.png",
+        "spines": [
+          1933,
+          1936
+        ],
         "is_install": true,
         "is_install_cn": false,
         "is_install_global": false,
         "rarity": 3,
         "limited": false,
-        "sd_model_image": "",
-        "recollection_lobby_image": "",
-        "game_id": 0,
-        "dev_name": ""
+        "sd_model_image": "//static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/EnemyInfo_CH0358.png",
+        "recollection_lobby_image": "//static.kivo.wiki/images/students/%E8%82%A5%E7%94%B0%20%E8%82%B2%E7%BE%8E/original/ikumi_home.jpg",
+        "game_id": 10156,
+        "dev_name": "CH0358"
       }
     ]
   },
@@ -18659,8 +18684,8 @@
     "given_name": "真美",
     "family_name_jp": "真壁",
     "given_name_jp": "マミ",
-    "family_name_kr": "",
-    "given_name_kr": "",
+    "family_name_kr": "마카베",
+    "given_name_kr": "마미",
     "family_name_en": "Makabe",
     "given_name_en": "Mami",
     "family_name_tw": "",
@@ -18678,17 +18703,21 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E9%BA%BB%E7%BE%8E/original/59573f2888d3826dee1c48fdcc9d299f.png",
-        "spines": [],
+        "avatar": "//static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/Student_Portrait_CH0359_Collection.png",
+        "spines": [
+          1934,
+          1937,
+          1932
+        ],
         "is_install": true,
         "is_install_cn": false,
         "is_install_global": false,
         "rarity": 3,
         "limited": false,
-        "sd_model_image": "",
-        "recollection_lobby_image": "",
-        "game_id": 0,
-        "dev_name": ""
+        "sd_model_image": "//static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/EnemyInfo_CH0359.png",
+        "recollection_lobby_image": "//static.kivo.wiki/images/students/%E7%9C%9F%E5%A3%81%20%E7%9C%9F%E7%BE%8E/original/CH0359_home_Idle_01_1.8664999999999994.jpg",
+        "game_id": 20065,
+        "dev_name": "CH0359"
       }
     ]
   }

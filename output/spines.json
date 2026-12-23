@@ -7222,5 +7222,41 @@
     "name": "CH0327_Emoji",
     "remark": "技能互动动画",
     "type": "spr"
+  },
+  {
+    "id": 1932,
+    "name": "CH0359_Emoji",
+    "remark": "技能互动动画",
+    "type": "spr"
+  },
+  {
+    "id": 1933,
+    "name": "CH0358_spr",
+    "remark": "初始立绘",
+    "type": "spr"
+  },
+  {
+    "id": 1934,
+    "name": "CH0359_spr",
+    "remark": "初始立绘",
+    "type": "spr"
+  },
+  {
+    "id": 1935,
+    "name": "CH0360_spr",
+    "remark": "初始立绘",
+    "type": "spr"
+  },
+  {
+    "id": 1936,
+    "name": "CH0358_home",
+    "remark": "",
+    "type": "home"
+  },
+  {
+    "id": 1937,
+    "name": "CH0359_home",
+    "remark": "",
+    "type": "home"
   }
 ]
