@@ -12918,7 +12918,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E6%AF%94%E7%BA%B3/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%AF%94%E7%BA%B3/original/PermanentRaid_Portrait_Binah.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -12959,7 +12959,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E5%87%AF%E8%B5%9B%E5%BE%B7/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E5%87%AF%E8%B5%9B%E5%BE%B7/original/PermanentRaid_Portrait_Chesed.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -12991,7 +12991,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E9%9C%8D%E5%BE%B7/avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E9%9C%8D%E5%BE%B7/original/Hod_new.png",
         "spines": [
           624
         ],
@@ -13000,7 +13000,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E9%9C%8D%E5%BE%B7/original/PermanentRaid_Portrait_Hod.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -13110,7 +13110,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/KAITEN%20FX%20MK.0/avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20KAITEN%20FX%20MK.0/original/AgAABUDZWCUguVgxVa9CRI3GkGTrVgW6_2.png",
         "spines": [
           545
         ],
@@ -13119,7 +13119,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20KAITEN%20FX%20MK.0/original/PermanentRaid_Portrait_Kaitenger.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -13151,7 +13151,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E7%99%BD&%E9%BB%91/avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E7%99%BD&%E9%BB%91/original/AgAABUDZWCXda9A9hQtLE6ny7J9EXoLj.png",
         "spines": [
           546
         ],
@@ -13160,7 +13160,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E7%99%BD&%E9%BB%91/original/PermanentRaid_Portrait_ShiroKuro.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -13192,7 +13192,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%E4%BD%A9%E7%BD%97%E7%BD%97%E6%96%AF%E6%8B%89/avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E4%BD%A9%E6%B4%9B%E6%B4%9B%E6%96%AF%E6%8B%89/original/AgAABUDZWCUU5YzZtqpIs7oEK4rhM2oD.png",
         "spines": [
           547
         ],
@@ -13201,7 +13201,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E4%BD%A9%E6%B4%9B%E6%B4%9B%E6%96%AF%E6%8B%89/original/PermanentRaid_Portrait_Perorozilla.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -14168,7 +14168,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E5%B8%8C%E7%BD%97%E5%B0%BC%E7%A9%86%E6%96%AF/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E5%B8%8C%E7%BD%97%E5%B0%BC%E7%A9%86%E6%96%AF/original/PermanentRaid_Portrait_Hieronymus.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -14209,7 +14209,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E6%88%88%E5%85%B9/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%88%88%E5%85%B9/original/PermanentRaid_Portrait_Goz.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -14250,7 +14250,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E6%A0%BC%E9%87%8C%E9%AB%98%E5%88%A9/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%A0%BC%E9%87%8C%E9%AB%98%E5%88%A9/original/PermanentRaid_Portrait_EN0005.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -14333,7 +14333,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E7%8C%AB%E9%AC%BC%E9%BB%91%E5%BD%B1/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E7%8C%AB%E9%AC%BC%E9%BB%91%E5%BD%B1/original/PermanentRaid_Portrait_EN0006.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -14498,7 +14498,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%E7%9B%96%E5%B8%83%E6%8B%89/sd_model.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E7%9B%96%E5%B8%83%E6%8B%89/original/PermanentRaid_Portrait_EN0010.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -15164,7 +15164,7 @@
     "given_name_tw": "明美",
     "family_name_cn": "栗滨",
     "given_name_cn": "明美",
-    "school_id": 17,
+    "school_id": 2,
     "is_npc": false,
     "pages": [
       {
@@ -15505,7 +15505,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%20%E9%9C%8D%E5%85%8B%E7%8E%9B/original/Chokmah_avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E9%9C%8D%E5%85%8B%E7%8E%9B/original/Chokmah_new.png",
         "spines": [],
         "is_install": false,
         "is_install_cn": false,
@@ -15575,7 +15575,7 @@
     "given_name_en": "Mirai",
     "family_name_tw": "吾妻",
     "given_name_tw": "未來",
-    "family_name_cn": "",
+    "family_name_cn": "吾妻",
     "given_name_cn": "未来",
     "school_id": 4,
     "is_npc": false,
@@ -15842,7 +15842,7 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%20%E6%8F%90%E6%B3%95%E5%8B%92%E7%89%B9/original/Tiphareth_Avatar.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E6%8F%90%E6%B3%95%E5%8B%92%E7%89%B9/original/Tephereth_new.png",
         "spines": [],
         "is_install": false,
         "is_install_cn": false,
@@ -16100,8 +16100,8 @@
     "given_name_en": "Rena",
     "family_name_tw": "衣斐",
     "given_name_tw": "玲奈",
-    "family_name_cn": "",
-    "given_name_cn": "",
+    "family_name_cn": "衣斐",
+    "given_name_cn": "莱娜",
     "school_id": 14,
     "is_npc": false,
     "pages": [
@@ -16350,7 +16350,7 @@
     "family_name_tw": "",
     "given_name_tw": "啟示錄的天使",
     "family_name_cn": "",
-    "given_name_cn": "",
+    "given_name_cn": "启示录天使",
     "school_id": 25,
     "is_npc": true,
     "pages": [
@@ -16391,8 +16391,8 @@
     "given_name_en": "Maia",
     "family_name_tw": "立木",
     "given_name_tw": "舞彩",
-    "family_name_cn": "",
-    "given_name_cn": "",
+    "family_name_cn": "立木",
+    "given_name_cn": "迈亚",
     "school_id": 10,
     "is_npc": false,
     "pages": [
@@ -16433,7 +16433,7 @@
     "family_name_tw": "梯",
     "given_name_tw": "昴",
     "family_name_cn": "",
-    "given_name_cn": "",
+    "given_name_cn": "昴",
     "school_id": 10,
     "is_npc": false,
     "pages": [
@@ -16562,7 +16562,7 @@
     "family_name_tw": "",
     "given_name_tw": "裕美",
     "family_name_cn": "",
-    "given_name_cn": "",
+    "given_name_cn": "广美",
     "school_id": 14,
     "is_npc": false,
     "pages": [
@@ -16603,7 +16603,7 @@
     "family_name_tw": "",
     "given_name_tw": "耶索德",
     "family_name_cn": "",
-    "given_name_cn": "",
+    "given_name_cn": "耶索德",
     "school_id": 21,
     "is_npc": true,
     "pages": [
@@ -16622,7 +16622,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E8%80%B6%E7%B4%A2%E5%BE%B7/original/PermanentRaid_Portrait_EN0013.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -17142,14 +17142,14 @@
         "skin_en": "",
         "skin_tw": "",
         "skin_cn": "",
-        "avatar": "//static.kivo.wiki/images/students/%20%E6%B2%B9%E6%A1%B6%E8%9F%B9/original/drumbarka.png",
+        "avatar": "//static.kivo.wiki/images/students/%20%E9%92%A2%E6%A1%B6%E8%9F%B9/original/Crab_new.png",
         "spines": [],
         "is_install": false,
         "is_install_cn": false,
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%B2%B9%E6%A1%B6%E8%9F%B9/original/EnemyInfo.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E9%92%A2%E6%A1%B6%E8%9F%B9/original/PermanentRaid_Portrait_EN0022.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
@@ -18151,11 +18151,11 @@
     "family_name_jp": "",
     "given_name_jp": "トオル",
     "family_name_kr": "",
-    "given_name_kr": "",
+    "given_name_kr": "토오루",
     "family_name_en": "",
-    "given_name_en": "",
+    "given_name_en": "Tooru",
     "family_name_tw": "",
-    "given_name_tw": "",
+    "given_name_tw": "透",
     "family_name_cn": "",
     "given_name_cn": "",
     "school_id": 15,
@@ -18464,7 +18464,7 @@
         "is_install_global": false,
         "rarity": 0,
         "limited": false,
-        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%B0%94%E5%9E%AB%E8%88%B9/original/EnemyInfo_Wakamo_HoverCraft_Original.png",
+        "sd_model_image": "//static.kivo.wiki/images/students/%20%E6%B0%94%E5%9E%AB%E8%88%B9/original/PermanentRaid_Portrait_HoverCraft.png",
         "recollection_lobby_image": "",
         "game_id": 0,
         "dev_name": ""
