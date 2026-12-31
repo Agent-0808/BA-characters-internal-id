@@ -16432,7 +16432,7 @@
     "given_name_en": "Subaru",
     "family_name_tw": "梯",
     "given_name_tw": "昴",
-    "family_name_cn": "",
+    "family_name_cn": "梯",
     "given_name_cn": "昴",
     "school_id": 10,
     "is_npc": false,
@@ -16454,7 +16454,7 @@
           1187
         ],
         "is_install": true,
-        "is_install_cn": false,
+        "is_install_cn": true,
         "is_install_global": true,
         "rarity": 3,
         "limited": false,
